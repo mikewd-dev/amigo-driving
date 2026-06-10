@@ -34,8 +34,8 @@
                         <Link to="/terms" className="text-sm/6 font-semibold text-gray-900 hover:underline">
                             Terms
                         </Link>
-                        <Link to="/reviews" className="text-sm/6 font-semibold text-gray-900 hover:underline">
-                            Reviews
+                        <Link to="/testimonials" className="text-sm/6 font-semibold text-gray-900 hover:underline">
+                            Testimonials
                         </Link>
                     </div>
                 </nav>

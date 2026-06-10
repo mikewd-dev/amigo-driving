@@ -2,7 +2,7 @@ import Navbar from "./Navbar";
 import image1 from "./assets/images/driving-test-pass48.jpg";
 import image2 from "./assets/images/driving-test-pass47.jpg";
 
-const Reviews = () => {
+const Testimonials = () => {
     return (
         <main className="bg-white">
              <header className="absolute inset-x-0 top-0 z-50">
@@ -64,4 +64,4 @@ const Reviews = () => {
         </main>
     );
 };
-export default Reviews;
+export default Testimonials;

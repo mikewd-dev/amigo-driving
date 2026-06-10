@@ -4,7 +4,8 @@ import Prices from "./Prices";
 import LessonAreas from "./LessonAreas";
 import Bookings from "./Bookings";
 import Terms from "./Terms";
-import Reviews from "./Reviews";
+import Testimonials from "./Testimonials";
+import Footer from "./Footer";
 import './App.css';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 
@@ -14,7 +15,7 @@ export default function App() {
 
 
   return (
-    
+   <div className="App"> 
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Home />} />
@@ -23,9 +24,11 @@ export default function App() {
         <Route path="/lesson-areas" element={<LessonAreas />} />
         <Route path="/bookings" element={<Bookings />} />
         <Route path="/terms" element={<Terms />} />
-        <Route path="/reviews" element={<Reviews />} />
+        <Route path="/testimonials" element={<Testimonials />} />
       </Routes>
+      <Footer />
     </BrowserRouter>
+    </div>
   )
 }
 
